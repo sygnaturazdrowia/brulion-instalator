@@ -1,0 +1,6 @@
+Brulion – aktualny instalator
+wersja: 1.48 (141)
+data: 2026-12-26 20:49
+plik: Brulion.dmg (12007 kB)
+sha256: 0feaee34c3db827c93c31539528438fca4ee691a56feef8a0e59b54f6dcf6664
+pobierz: https://github.com/sygnaturazdrowia/brulion/raw/main/Instalator/Brulion.dmg

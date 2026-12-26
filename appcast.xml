@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Brulion</title>
+    <item>
+      <title>Brulion 1.48</title>
+      <pubDate>Sat, 26 Dec 2026 20:51:04 +0100</pubDate>
+      <sparkle:version>141</sparkle:version>
+      <sparkle:shortVersionString>1.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Brulion 1.48</h3><ul><li><b>Automatyczne aktualizacje.</b> Brulion sam sprawdza co godzinę, czy jest nowa wersja, i pobiera ją w tle – jak Dom i Framo. Pobrana wersja instaluje się przy zamknięciu Brulionu albo od razu po kliknięciu „nowa …” w dolnym rogu paska bocznego. Brulion › Sprawdź uaktualnienia… sprawdza od razu.</li><li><b>Instalacja jednym kliknięciem.</b> Brulion otwarty z instalatora sam kopiuje się do Programów i wysuwa instalator. Instalator na inny Mac: github.com/sygnaturazdrowia/brulion-instalator.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/sygnaturazdrowia/brulion-instalator/main/Brulion-1.48-141.zip" length="11008778" type="application/octet-stream" sparkle:edSignature="dHyfGjJkIV4dS0dd/bjRdjol/UEtaHzvoSx61nF3jlYdXY3ClpssrPLPbgy92a409zxteiQQnmdlhgpx3dEYDQ=="/>
+    </item>
+  </channel>
+</rss>
